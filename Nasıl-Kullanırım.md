@@ -1,0 +1,1 @@
+## İlk önce bu repo yu bilgisayarınıza indiriniz.
